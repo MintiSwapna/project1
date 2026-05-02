@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title> swami Medical Wholesale</title>
+
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f5f7fa;
+}
+
+/* Header */
+.header {
+  background: #0f766e;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header input {
+  padding: 8px;
+  width: 300px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Banner */
+.banner {
+  background: #14b8a6;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.cat {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 120px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Products */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+button {
+  background: #0f766e;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.cat {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 120px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-decoration: none;
+  color: black;
+  display: inline-block;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">
+  <h2> Swami MedWholesale</h2>
+  <input type="text" placeholder="Search medicines...">
+  <div>Login | Cart</div>
+</div>
+
+<div class="banner">
+  <h1>Bulk Medicines at Best Prices</h1>
+  <p>Trusted Pharma Distributor</p>
+</div>
+
+<div class="categories">
+ <a href="tablets.html" class="cat">Tablets</a>
+  <a href="syrups.html" class="cat">Syrups</a>
+<a href="injections.html" class="cat">Injections</a>
+<a href="equipment.html" class="cat">Equipment</a>
+
+
+</div>
+
+<div class="products">
+  <div class="card">
+    <h4>Paracetamol 500mg</h4>
+    <p>₹500 / box</p>
+    <button>Add to Cart</button>
+    
+
+  </div>
+
+  <div class="card">
+    <h4>Azithromycin</h4>
+    <p>₹1200 / box</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <h4>Cough Syrup</h4>
+    <p>₹300 / pack</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <h4>Insulin Injection</h4>
+    <p>₹2500</p>
+    <button>Add to Cart</button>
+  </div>
+   
+
+
+
+<button onclick="showAvailable()">Show Available Medicines</button>
+
+</div>
+
+</body>
+</html>
